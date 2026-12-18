@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "piece": {
+    "slug": "gate-memos",
+    "kind": "card",
+    "card": "P111",
+    "title": "Gate Memos"
+  },
+  "url": "https://studionephele.com/work/gate-memos/",
+  "cleared_on": "2026-12-18",
+  "cleared_by": {
+    "ran": "publish-clearance subagent (Claude Opus 5.5, high) and the main session (Claude Opus 5.5)",
+    "approved": "Aaron",
+    "words": "Good to go. / go ahead and deploy to production once tests pass"
+  },
+  "result": "pass",
+  "checks": [
+    {
+      "id": "mechanical-scan",
+      "result": "pass",
+      "evidence": "scan-identifiers.sh exit 0 on the memos, pages, public/gate-memos, both PDFs' text and the site diff 256b586..9ec1222; fixes re-scanned in the staging deploy"
+    },
+    {
+      "id": "content-rules",
+      "result": "pass",
+      "evidence": "no uncleared fiction, company IP, sealed material, private people or rater identities; five fixes applied (site 8f26596, gate-memos cd11bf0); fact-check of every figure (44 issues resolved)"
+    },
+    {
+      "id": "name-sweep",
+      "result": "pass",
+      "evidence": "Gate Memos clear on arXiv, GitHub, Hugging Face, PyPI, npm and the web (17 Dec 2026); chosen by Aaron"
+    },
+    {
+      "id": "hosting",
+      "result": "pass",
+      "evidence": "curl -sIL 200 on /work/gate-memos/, its five decision pages, the PDF, both template files and the link-preview image (site v1.80)"
+    },
+    {
+      "id": "final-look",
+      "result": "pass",
+      "evidence": "1440 and 390 px, light and dark, every page; the phone layout fixed and held by e2e/gate-memos.spec.ts; Aaron read the ten memos as a PDF"
+    },
+    {
+      "id": "phase-5-thesis-and-plain-words",
+      "result": "pass",
+      "evidence": "publish-clearance subagent (Claude Opus 5.5, high), 18 Dec 2026: PASS WITH FIXES, no stop item; nine mechanical fixes and one optional wording change applied (site e4bf36d); scan-identifiers.sh --public exit 0 on THESIS.md and every changed site file; every thesis figure traced to the records; site v1.84 in production, curl -sIL 200 on the page, the PDF and both template files; the plain-words layer passes the site's plain-words tests (grade 2.5) and its browser tests at six viewports"
+    },
+    {
+      "id": "phase-6-final",
+      "result": "pass",
+      "evidence": "publish-clearance subagent (Claude Opus 5.5, high), 18 Dec 2026: PASS WITH FIXES, no stop item; eight fixes applied to the repository's record files and to its commit identity; scan-identifiers.sh --public exit 0 on the whole gate-memos tree after the fixes and on the site's gate-memos files and diff; 40 public links 200"
+    }
+  ],
+  "scope": [
+    "https://studionephele.com/work/gate-memos/",
+    "https://studionephele.com/work/gate-memos/<five slugs>/",
+    "https://studionephele.com/gate-memos/gate-memos.pdf",
+    "https://studionephele.com/gate-memos/gate-memo-template.md",
+    "https://studionephele.com/gate-memos/gate-memo-template.pdf",
+    "Check the Gate's listing (paused line)",
+    "The thesis (THESIS.md, on the page as three sections) and the page's plain-words layer (site v1.84)",
+    "https://github.com/aaronlsmiles/gate-memos (whole tree)"
+  ],
+  "scan": {
+    "tool": "tools/scan-identifiers.sh",
+    "exit": 0,
+    "terms_sha256": "c467431f7c329a651e05a68378565e90f22eaf86c83f4b8717f92a3941172d6f"
+  },
+  "notes": "Covers the memos and programme page (18 Dec 2026, v1.80) and the thesis and plain-words layer (18 Dec 2026, v1.84). The two handover packs were cleared in their own private reports. The repository went public on 18 Dec 2026 as one fresh commit, after a final clearance of its whole tree."
+}
