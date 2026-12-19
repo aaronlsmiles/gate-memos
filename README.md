@@ -14,5 +14,6 @@ Page: https://studionephele.com/work/gate-memos/ · All ten memos as one PDF: ht
 - `template/`: the blank memo template, in Markdown and PDF.
 - `tools/build_pdf.py`: builds the PDF and fails if any memo runs past one A4 page.
 - `THESIS.md`: what writing the memos showed (what it explores, why it matters, what it suggests).
+- `LICENSE.md`: the memos, template and thesis are CC BY 4.0; the build script and tests are MIT.
 
 Every memo is drawn from records as they were filed, with their dates. Nothing is backdated, and anything written later is marked with the day it was written.
